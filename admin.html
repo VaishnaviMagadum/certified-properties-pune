@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Certified Properties Pune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/admin.css" />
+</head>
+<body class="admin-body">
+
+  <!-- Sidebar -->
+  <aside class="admin-sidebar" id="adminSidebar">
+    <div class="admin-sidebar-brand">
+      <div class="brand-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/>
+        </svg>
+      </div>
+      <div>
+        <div class="admin-brand-name">Certified Properties</div>
+        <div class="admin-brand-sub">Admin Dashboard</div>
+      </div>
+    </div>
+
+    <nav class="admin-nav">
+      <a href="#overview" class="admin-nav-link active" data-section="overview">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+        Overview
+      </a>
+      <a href="#properties" class="admin-nav-link" data-section="properties">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Properties
+      </a>
+      <a href="#projects" class="admin-nav-link" data-section="projects">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="8" height="8" x="2" y="2" rx="2"/><rect width="8" height="8" x="14" y="2" rx="2"/><rect width="8" height="8" x="2" y="14" rx="2"/><rect width="8" height="8" x="14" y="14" rx="2"/></svg>
+        Projects
+      </a>
+      <a href="#users" class="admin-nav-link" data-section="users">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Users
+      </a>
+      <a href="#inquiries" class="admin-nav-link" data-section="inquiries">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.19 11.9 19.79 19.79 0 0 1 1.1 3.27 2 2 0 0 1 3.07 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16l.92.92z"/></svg>
+        Inquiries
+      </a>
+      <a href="#add-property" class="admin-nav-link" data-section="add-property">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="16"/><line x1="8" x2="16" y1="12" y2="12"/></svg>
+        Add Property
+      </a>
+      <a href="#settings" class="admin-nav-link" data-section="settings">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        Settings
+      </a>
+    </nav>
+
+    <div class="admin-sidebar-footer">
+      <a href="home.html" class="admin-nav-link">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        Back to Portal
+      </a>
+      <button type="button" class="admin-nav-link" id="adminLogoutBtn" style="width:100%; text-align:left;">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+        Sign Out
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <div class="admin-main">
+
+    <!-- Top Bar -->
+    <header class="admin-topbar">
+      <div class="admin-topbar-left">
+        <button class="admin-menu-toggle" id="adminMenuToggle" aria-label="Toggle sidebar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" x2="21" y1="6" y2="6"/><line x1="3" x2="21" y1="12" y2="12"/><line x1="3" x2="21" y1="18" y2="18"/></svg>
+        </button>
+        <h1 class="admin-page-title" id="adminPageTitle">Overview</h1>
+      </div>
+      <div class="admin-topbar-right">
+        <div class="admin-search-wrap">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/></svg>
+          <input type="text" id="adminGlobalSearch" placeholder="Search properties, users…" class="admin-search-input" />
+        </div>
+        <div class="admin-topbar-user">
+          <div class="admin-avatar" id="adminAvatarBadge">AD</div>
+          <span id="adminUserName">Admin</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Toast -->
+    <div class="admin-toast" id="adminToast"></div>
+
+    <!-- ===================== SECTION: OVERVIEW ===================== -->
+    <section class="admin-section active" id="section-overview">
+      <div class="admin-stats-grid" id="statsGrid">
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:#e8f4fd; color:#1d6fa4;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-value" id="statTotalProps">—</div>
+            <div class="admin-stat-label">Total Properties</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:#fef9e7; color:#b7791f;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="8" height="8" x="2" y="2" rx="2"/><rect width="8" height="8" x="14" y="2" rx="2"/><rect width="8" height="8" x="2" y="14" rx="2"/><rect width="8" height="8" x="14" y="14" rx="2"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-value" id="statTotalProjects">—</div>
+            <div class="admin-stat-label">Projects Listed</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:#eaf7f0; color:#157a3c;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-value" id="statTotalUsers">—</div>
+            <div class="admin-stat-label">Registered Users</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:#fdf2f8; color:#9b2c7e;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.19 11.9"/><path d="M1.1 3.27A2 2 0 0 1 3.07 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-value" id="statTotalInquiries">—</div>
+            <div class="admin-stat-label">Inquiries Received</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:#f0e8ff; color:#6b21a8;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-value" id="statForSale">—</div>
+            <div class="admin-stat-label">For Sale</div>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:#fff0e8; color:#c05621;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
+          </div>
+          <div>
+            <div class="admin-stat-value" id="statForRent">—</div>
+            <div class="admin-stat-label">For Rent</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Inquiries Preview -->
+      <div class="admin-card">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">Recent Inquiries</h2>
+          <button type="button" class="btn btn-outline btn-sm" data-nav-to="inquiries">View All</button>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="recentInquiriesTable">
+            <thead>
+              <tr><th>Name</th><th>Subject</th><th>Phone</th><th>Date</th></tr>
+            </thead>
+            <tbody id="recentInquiriesTbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Recently Added Properties -->
+      <div class="admin-card" style="margin-top:20px;">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">Recently Added Properties</h2>
+          <button type="button" class="btn btn-outline btn-sm" data-nav-to="properties">View All</button>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="recentPropsTable">
+            <thead>
+              <tr><th>Title</th><th>Locality</th><th>Price</th><th>Purpose</th><th>Type</th></tr>
+            </thead>
+            <tbody id="recentPropsTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: PROPERTIES ===================== -->
+    <section class="admin-section" id="section-properties">
+      <div class="admin-card">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">All Properties <span class="admin-count-badge" id="propCountBadge">0</span></h2>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <select class="admin-select" id="propFilterPurpose">
+              <option value="">All Purposes</option>
+              <option value="Sale">For Sale</option>
+              <option value="Rent">For Rent</option>
+            </select>
+            <select class="admin-select" id="propFilterType">
+              <option value="">All Types</option>
+              <option value="Residential Apartment">Apartment</option>
+              <option value="Bungalow">Bungalow</option>
+              <option value="Open Plot">Plot</option>
+              <option value="Commercial Shop">Commercial Shop</option>
+              <option value="Commercial Showroom">Commercial Showroom</option>
+            </select>
+            <button type="button" class="btn btn-primary btn-sm" data-nav-to="add-property">+ Add Property</button>
+          </div>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="propertiesTable">
+            <thead>
+              <tr>
+                <th>ID</th><th>Title</th><th>Locality</th><th>Price</th>
+                <th>Purpose</th><th>Type</th><th>Area (sq.ft)</th><th>Source</th><th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="propertiesTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: PROJECTS ===================== -->
+    <section class="admin-section" id="section-projects">
+      <div class="admin-card">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">All Projects <span class="admin-count-badge" id="projCountBadge">0</span></h2>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="projectsTable">
+            <thead>
+              <tr><th>ID</th><th>Name</th><th>Locality</th><th>Category</th><th>Price Range</th><th>Possession</th><th>RERA</th><th>Land Area</th></tr>
+            </thead>
+            <tbody id="projectsTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: USERS ===================== -->
+    <section class="admin-section" id="section-users">
+      <div class="admin-card">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">Registered Users <span class="admin-count-badge" id="userCountBadge">0</span></h2>
+          <button type="button" class="btn btn-outline btn-sm" id="exportUsersBtn">Export CSV</button>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="usersTable">
+            <thead>
+              <tr><th>#</th><th>Name</th><th>Email</th><th>Phone</th><th>Role</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="usersTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: INQUIRIES ===================== -->
+    <section class="admin-section" id="section-inquiries">
+      <div class="admin-card">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">All Inquiries <span class="admin-count-badge" id="inquiryCountBadge">0</span></h2>
+          <div style="display:flex;gap:10px;">
+            <button type="button" class="btn btn-outline btn-sm" id="exportInquiriesBtn">Export CSV</button>
+            <button type="button" class="btn btn-outline btn-sm" id="clearInquiriesBtn" style="color:var(--rose-600);">Clear All</button>
+          </div>
+        </div>
+        <div class="admin-table-wrap">
+          <table class="admin-table" id="inquiriesTable">
+            <thead>
+              <tr><th>#</th><th>Subject</th><th>Name</th><th>Phone</th><th>Date</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="inquiriesTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: ADD PROPERTY ===================== -->
+    <section class="admin-section" id="section-add-property">
+      <div class="admin-card" style="max-width:720px;">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title" id="addPropFormTitle">Add New Property</h2>
+        </div>
+        <form id="adminAddPropForm" novalidate>
+          <input type="hidden" id="editPropId" value="" />
+          <div class="admin-form-grid">
+            <div class="form-group">
+              <label class="form-label">Property Title *</label>
+              <input type="text" id="apTitle" class="form-control" placeholder="e.g. 2 BHK in Kharadi" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Purpose *</label>
+              <select id="apPurpose" class="form-control" required>
+                <option value="">Select</option>
+                <option value="Sale">For Sale</option>
+                <option value="Rent">For Rent</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Property Type *</label>
+              <select id="apType" class="form-control" required>
+                <option value="">Select</option>
+                <option value="Residential Apartment">Residential Apartment</option>
+                <option value="Bungalow">Bungalow</option>
+                <option value="Open Plot">Open Plot</option>
+                <option value="Commercial Shop">Commercial Shop</option>
+                <option value="Commercial Showroom">Commercial Showroom</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Locality *</label>
+              <select id="apLocality" class="form-control" required>
+                <option value="">Select</option>
+                <option>Kharadi</option><option>Lohegaon</option><option>Dhanori</option>
+                <option>Wagholi</option><option>Viman Nagar</option><option>Wadgaon Sheri</option>
+                <option>Tingre Nagar</option><option>Keshav Nagar</option><option>Hadapsar</option>
+                <option>Mundhwa</option><option>Charholi Budruk</option><option>Vishrantwadi</option>
+                <option>Kalyani Nagar</option><option>Hinjewadi</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Price (₹) *</label>
+              <input type="number" id="apPrice" class="form-control" placeholder="e.g. 8500000" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Area (sq.ft) *</label>
+              <input type="number" id="apArea" class="form-control" placeholder="e.g. 950" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Bedrooms (BHK)</label>
+              <select id="apBhk" class="form-control">
+                <option value="0">N/A (Plot/Commercial)</option>
+                <option value="1">1 BHK</option>
+                <option value="2">2 BHK</option>
+                <option value="3">3 BHK</option>
+                <option value="4">4 BHK</option>
+                <option value="5">5 BHK+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Furnishing</label>
+              <select id="apFurnishing" class="form-control">
+                <option value="Unfurnished">Unfurnished</option>
+                <option value="Semi Furnished">Semi Furnished</option>
+                <option value="Fully Furnished">Fully Furnished</option>
+                <option value="Basic Furnished">Basic Furnished</option>
+                <option value="NA Plot">NA Plot</option>
+              </select>
+            </div>
+            <div class="form-group" style="grid-column:1/-1;">
+              <label class="form-label">Badge / Tag</label>
+              <input type="text" id="apBadge" class="form-control" placeholder="e.g. Zero Brokerage, 7% ROI, Verified" />
+            </div>
+            <div class="form-group" style="grid-column:1/-1;">
+              <label class="form-label">Description</label>
+              <textarea id="apDesc" class="form-control" rows="3" placeholder="Short property description…"></textarea>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:4px;">
+            <button type="submit" class="btn btn-primary" id="apSubmitBtn">Publish Property</button>
+            <button type="button" class="btn btn-outline" id="apCancelEditBtn" style="display:none;">Cancel Edit</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== SECTION: SETTINGS ===================== -->
+    <section class="admin-section" id="section-settings">
+      <div class="admin-card" style="max-width:600px;">
+        <div class="admin-card-header">
+          <h2 class="admin-card-title">Site Settings</h2>
+        </div>
+
+        <div class="admin-settings-group">
+          <h3 class="admin-settings-heading">Company Info</h3>
+          <div class="admin-form-grid">
+            <div class="form-group">
+              <label class="form-label">Company Name</label>
+              <input type="text" id="settingCompanyName" class="form-control" value="Certified Properties" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Primary Phone</label>
+              <input type="text" id="settingPhone" class="form-control" value="+91 9222445513" />
+            </div>
+            <div class="form-group" style="grid-column:1/-1;">
+              <label class="form-label">Support Email</label>
+              <input type="email" id="settingEmail" class="form-control" value="support@certifiedproperties.in" />
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-settings-group">
+          <h3 class="admin-settings-heading">Admin Password</h3>
+          <div class="admin-form-grid">
+            <div class="form-group">
+              <label class="form-label">New Admin Password</label>
+              <input type="password" id="settingNewPassword" class="form-control" placeholder="Min 6 characters" />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Confirm Password</label>
+              <input type="password" id="settingConfirmPassword" class="form-control" placeholder="Repeat password" />
+            </div>
+          </div>
+        </div>
+
+        <div class="admin-settings-group">
+          <h3 class="admin-settings-heading">Data Management</h3>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+            <button type="button" class="btn btn-outline btn-sm" id="exportAllDataBtn">Export All Data (JSON)</button>
+            <button type="button" class="btn btn-outline btn-sm" id="clearCustomPropsBtn" style="color:var(--rose-600);">Clear User-Submitted Properties</button>
+            <button type="button" class="btn btn-outline btn-sm" id="clearAllUsersBtn" style="color:var(--rose-600);">Reset Registered Users</button>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary" id="saveSettingsBtn" style="margin-top:16px;">Save Settings</button>
+      </div>
+    </section>
+
+  </div><!-- /.admin-main -->
+
+  <!-- Property Detail Modal -->
+  <div class="modal-backdrop" id="adminPropModal">
+    <div class="modal-dialog" style="width:min(700px,96%);">
+      <button type="button" class="modal-close" id="closeAdminPropModal">&times;</button>
+      <div id="adminPropModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Confirm Dialog -->
+  <div class="modal-backdrop" id="confirmDialog">
+    <div class="modal-dialog" style="width:min(400px,96%); text-align:center; padding:34px 28px;">
+      <p id="confirmMsg" style="font-size:1rem;margin-bottom:22px;line-height:1.5;"></p>
+      <div style="display:flex;gap:10px;justify-content:center;">
+        <button type="button" class="btn btn-primary" id="confirmYesBtn">Confirm</button>
+        <button type="button" class="btn btn-outline" id="confirmNoBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

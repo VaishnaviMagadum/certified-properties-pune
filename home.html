@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certified Properties — Latest Pune Properties, Projects &amp; NA Plots</title>
+  <meta
+    name="description"
+    content="With 10+ years of experience developing and curating flats, bungalows, Collector NA plots, and commercial spaces in Pune with Zero Brokerage and Bottom Rate Guarantee."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-contacts">
+        <a href="tel:919222445513" class="utility-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          +91 9222445513 / +91 9320072003
+        </a>
+        <a href="mailto:support@certifiedproperties.in" class="utility-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect width="20" height="16" x="2" y="4" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          support@certifiedproperties.in
+        </a>
+        <span class="utility-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          Lohegaon, Pune 411047
+        </span>
+      </div>
+      <div class="utility-offers" id="welcomeUserLine">Welcome to Certified Properties</div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="home.html" class="brand-lockup">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 21h18" />
+            <path d="M5 21V7l8-4v18" />
+            <path d="M19 21V11l-6-4" />
+            <path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Certified Properties</span>
+          <span class="brand-sub">Pune • Bottom Rate Policy</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main Navigation">
+        <a href="#top" class="nav-link active">Home</a>
+        <a href="#projectsSection" class="nav-link">Projects</a>
+        <a href="#propertiesSection" class="nav-link">Properties</a>
+        <a href="#servicesSection" class="nav-link">Services</a>
+        <a href="#aboutSection" class="nav-link">About Us</a>
+        <a href="#contactSection" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="savedNavBtn" class="icon-pill-btn" title="Saved Shortlist">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="color: #e11d48;">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+          <span>Saved</span>
+          <span class="count-chip" id="savedCountBadge">0</span>
+        </button>
+
+        <button type="button" id="openSubmitPropBtn" class="btn btn-primary btn-sm">
+          + Submit Property
+        </button>
+
+        <div class="user-menu-wrap">
+          <button type="button" class="user-pill" id="userMenuBtn" aria-expanded="false">
+            <span class="user-avatar" id="userAvatar">CP</span>
+            <span id="userDisplayName">Member</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+
+          <div class="user-dropdown" id="userDropdown">
+            <div class="user-dropdown-header">
+              <strong id="dropdownFullName">Member</strong>
+              <span id="dropdownEmail">member@certifiedproperties.in</span>
+            </div>
+            <button type="button" class="dropdown-item" id="dropdownSavedBtn">
+              <span>Saved Properties</span>
+              <span class="badge badge-gold" id="dropdownSavedCount">0</span>
+            </button>
+            <a href="#servicesSection" class="dropdown-item">Loan &amp; EMI Calculator</a>
+            <button type="button" class="dropdown-item danger" id="logoutBtn">
+              <span>Sign Out</span>
+              <span>→</span>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" x2="21" y1="6" y2="6" />
+            <line x1="3" x2="21" y1="12" y2="12" />
+            <line x1="3" x2="21" y1="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Zero Brokerage & Festive Offer Strip -->
+  <div class="offer-ribbon">
+    <div class="container offer-ribbon-inner">
+      <span class="offer-tag">NO BROKERAGE POLICY</span>
+      <span class="offer-tag">BOTTOM RATE GUARANTEE</span>
+      <span class="offer-tag">FREE GUIDED SITE VISIT</span>
+      <span class="offer-tag">100% HOME LOAN OFFER AVAILABLE</span>
+      <span class="offer-tag">7% ASSURED RENTAL ROI ON SELECT COMMERCIALS</span>
+    </div>
+  </div>
+
+  <!-- Hero Showcase -->
+  <section class="hero-section" id="top">
+    <img
+      src="assets/images/hero-pune-residences.jpg"
+      alt="Pune luxury residential development"
+      class="hero-bg-img"
+    />
+    <div class="container hero-content-wrap">
+      <div class="hero-grid reveal-up">
+        <div>
+          <div class="hero-eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
+            <span>Trusted Real Estate Builders, Developers &amp; Advisors in Pune</span>
+          </div>
+          <h1 class="hero-title">
+            Collector NA Plots, <span>Luxury Homes</span> &amp; High-Street Commercials in Pune.
+          </h1>
+          <p class="hero-subtitle">
+            With 10+ years of experience developing and curating open plots, ready-to-move flats, bungalows, and
+            commercial showrooms across Kharadi, Lohegaon, Viman Nagar, Dhanori &amp; Wagholi.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#propertiesSection" class="btn btn-primary">Explore Certified Properties</a>
+            <button type="button" id="openHeroVisitBtn" class="btn btn-ghost-light">Book Free Site Visit</button>
+          </div>
+        </div>
+
+        <div class="hero-float-stage" aria-label="Floating Pune Property Showcase">
+          <div class="float-photo-card hero-fc-main">
+            <img src="assets/images/pune-clubhouse.jpg" alt="Pune luxury residential clubhouse and towers" />
+            <div class="float-caption">
+              <small>Kharadi &amp; Mundhwa • RERA Verified</small>
+              <strong>Mantra Magnus &amp; Riverside Residences • From ₹93 Lakh*</strong>
+            </div>
+          </div>
+
+          <div class="float-photo-card hero-fc-top">
+            <img src="assets/images/property-interior-living.jpg" alt="Furnished 3 BHK luxury living room in Pune" />
+            <div class="float-caption">
+              <small>Ready Possession</small>
+              <strong>XXL 2 &amp; 3 BHK • ₹58.99 Lakh*</strong>
+            </div>
+          </div>
+
+          <div class="float-photo-card hero-fc-bottom">
+            <img src="assets/images/pune-na-plots.jpg" alt="Collector NA plotted development in Pune" />
+            <div class="float-caption">
+              <small>Lohegaon &amp; Kunjirwadi</small>
+              <strong>Collector NA Plots &amp; Villas • From ₹29 Lakh*</strong>
+            </div>
+          </div>
+
+          <div class="hero-float-pill">
+            <span class="trust-metric-icon" style="width: 36px; height: 36px; border-radius: 10px;" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <div>
+              <strong>Bottom Rate Guarantee</strong>
+              <span>₹0 Brokerage • 100% Loan Offer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Smart Property Search Bar & Trust Metrics -->
+  <div class="container search-dock">
+    <div class="search-card">
+      <div class="search-mode-tabs">
+        <button type="button" class="search-mode-btn active" data-mode="All">All Properties</button>
+        <button type="button" class="search-mode-btn" data-mode="Sale">For Sale</button>
+        <button type="button" class="search-mode-btn" data-mode="Rent">For Rent</button>
+        <button type="button" class="search-mode-btn" data-mode="Plot">Plots &amp; Bungalows</button>
+        <button type="button" class="search-mode-btn" data-mode="Projects">New Projects</button>
+      </div>
+
+      <form id="searchForm" class="search-fields-grid">
+        <div class="search-field">
+          <label for="searchKeyword">Project / Society / Keyword</label>
+          <input
+            type="text"
+            id="searchKeyword"
+            class="form-control"
+            placeholder="e.g. BramhaCorp, Kharadi, NA Plot..."
+          />
+        </div>
+        <div class="search-field">
+          <label for="searchLocality">Pune Locality</label>
+          <select id="searchLocality" class="form-control">
+            <option value="">All Pune Localities</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="searchType">Property Type</label>
+          <select id="searchType" class="form-control">
+            <option value="">All Types</option>
+            <option value="Residential Apartment">Residential Apartment</option>
+            <option value="Bungalow">Bungalow / Villa</option>
+            <option value="Open Plot">Open / Collector NA Plot</option>
+            <option value="Commercial Shop">Commercial Shop</option>
+            <option value="Commercial Showroom">Commercial Showroom</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="searchBhk">Configuration</label>
+          <select id="searchBhk" class="form-control">
+            <option value="">Any BHK</option>
+            <option value="1">1 BHK</option>
+            <option value="2">2 BHK</option>
+            <option value="3">3 BHK</option>
+            <option value="4">4+ BHK</option>
+          </select>
+        </div>
+        <div class="search-field">
+          <label for="searchFurnishing">Furnishing</label>
+          <select id="searchFurnishing" class="form-control">
+            <option value="">Any</option>
+            <option value="Fully Furnished">Fully Furnished</option>
+            <option value="Semi Furnished">Semi Furnished</option>
+            <option value="Unfurnished">Unfurnished</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="height: 44px;">Search</button>
+      </form>
+    </div>
+
+    <div class="trust-metrics">
+      <div class="trust-metric-card">
+        <div class="trust-metric-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </div>
+        <div>
+          <strong>10+ Years</strong>
+          <span>Developing Pune Projects</span>
+        </div>
+      </div>
+
+      <div class="trust-metric-card">
+        <div class="trust-metric-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </div>
+        <div>
+          <strong>1,200+ Families</strong>
+          <span>Guided Zero-Brokerage Homes</span>
+        </div>
+      </div>
+
+      <div class="trust-metric-card">
+        <div class="trust-metric-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+        </div>
+        <div>
+          <strong>14+ Micro-Markets</strong>
+          <span>Kharadi to Hinjewadi Coverage</span>
+        </div>
+      </div>
+
+      <div class="trust-metric-card">
+        <div class="trust-metric-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+          </svg>
+        </div>
+        <div>
+          <strong>₹0 Brokerage</strong>
+          <span>Bottom Rate Price Guarantee</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- What Are You Looking For (Categories + Prime Pune Corridors) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">What Are You Looking For?</span>
+          <h2 class="section-title">Search. Discover. Find Your Perfect Pune Space.</h2>
+        </div>
+      </div>
+
+      <div class="categories-grid">
+        <button type="button" class="category-card" data-cat-filter="Sale">
+          <div class="category-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+              <path d="M3 21h18" />
+              <path d="M5 21V7l8-4v18" />
+              <path d="M19 21V11l-6-4" />
+            </svg>
+          </div>
+          <h3>Apartments &amp; Flats</h3>
+          <p>Urban comfort awaits! Explore modern 1, 2 &amp; 3 BHK flats designed for contemporary Pune living.</p>
+          <span class="category-count">Browse Ready &amp; New Homes →</span>
+        </button>
+
+        <button type="button" class="category-card" data-cat-filter="Plot">
+          <div class="category-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              <polyline points="9 22 9 12 15 12 15 22" />
+            </svg>
+          </div>
+          <h3>Houses &amp; Bungalows</h3>
+          <p>Discover serene retreats and independent luxury bungalows tailored to your family lifestyle.</p>
+          <span class="category-count">Explore Villas &amp; Bungalows →</span>
+        </button>
+
+        <button type="button" class="category-card" data-cat-filter="Plot">
+          <div class="category-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+              <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+              <line x1="9" x2="9" y1="3" y2="18" />
+              <line x1="15" x2="15" y1="6" y2="21" />
+            </svg>
+          </div>
+          <h3>Collector NA Plots</h3>
+          <p>Build your vision on clear-title Collector NA plots &amp; lands in high-growth Pune corridors.</p>
+          <span class="category-count">View Verified Plots →</span>
+        </button>
+
+        <button type="button" class="category-card" data-cat-filter="Commercial">
+          <div class="category-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+              <rect width="16" height="20" x="4" y="2" rx="2" />
+              <path d="M9 22v-4h6v4" />
+              <path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01" />
+            </svg>
+          </div>
+          <h3>Commercial Spaces</h3>
+          <p>High-street shops, Grade-A offices &amp; showrooms engineered for strong rental yield &amp; growth.</p>
+          <span class="category-count">Explore Commercials →</span>
+        </button>
+      </div>
+
+      <div class="corridors-grid" aria-label="Quick Filter by Pune Locality">
+        <button type="button" class="corridor-pill" data-quick-locality="Kharadi">
+          <strong>Kharadi</strong>
+          <span>IT Hub &amp; Luxury</span>
+        </button>
+        <button type="button" class="corridor-pill" data-quick-locality="Lohegaon">
+          <strong>Lohegaon</strong>
+          <span>NA Plots &amp; Villas</span>
+        </button>
+        <button type="button" class="corridor-pill" data-quick-locality="Viman Nagar">
+          <strong>Viman Nagar</strong>
+          <span>Premium Rentals</span>
+        </button>
+        <button type="button" class="corridor-pill" data-quick-locality="Dhanori">
+          <strong>Dhanori</strong>
+          <span>Family Residences</span>
+        </button>
+        <button type="button" class="corridor-pill" data-quick-locality="Wagholi">
+          <strong>Wagholi</strong>
+          <span>High-Street &amp; Homes</span>
+        </button>
+        <button type="button" class="corridor-pill" data-quick-locality="Wadgaon Sheri">
+          <strong>Wadgaon Sheri</strong>
+          <span>Central East Pune</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="section section-alt" id="projectsSection">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Featured Developments</span>
+          <h2 class="section-title">Explore Our Premier Pune Projects</h2>
+          <p class="section-desc">
+            Direct developer partnerships with zero brokerage, MahaRERA verification, and bottom-rate pricing.
+          </p>
+        </div>
+
+        <div class="filter-chips" id="projectFilterChips">
+          <button type="button" class="chip-btn active" data-proj-cat="All">All Projects</button>
+          <button type="button" class="chip-btn" data-proj-cat="Residential">Residential</button>
+          <button type="button" class="chip-btn" data-proj-cat="Commercial">Commercial</button>
+          <button type="button" class="chip-btn" data-proj-cat="Open Plot">NA Plotting</button>
+        </div>
+      </div>
+
+      <div class="cards-grid-3" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Featured & Recent Certified Properties Catalog -->
+  <section class="section" id="propertiesSection">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Latest Verified Inventory</span>
+          <h2 class="section-title">Certified Properties for Sale &amp; Rent</h2>
+          <p class="section-desc" id="propertyCountLabel">Loading certified listings...</p>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <label for="propertySort" style="font-size: 0.84rem; font-weight: 600; color: var(--text-secondary);">Sort:</label>
+          <select id="propertySort" class="form-control" style="width: auto; padding: 8px 12px;">
+            <option value="featured">Featured First</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="area-desc">Largest Sq.Ft First</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-toolbar">
+        <div class="filter-chips" id="propertyFilterChips">
+          <button type="button" class="chip-btn active" data-filter="All">All Listings</button>
+          <button type="button" class="chip-btn" data-filter="Sale">For Sale</button>
+          <button type="button" class="chip-btn" data-filter="Rent">For Rent</button>
+          <button type="button" class="chip-btn" data-filter="Plot">Plots &amp; Bungalows</button>
+          <button type="button" class="chip-btn" data-filter="Commercial">Commercial</button>
+          <button type="button" class="chip-btn" data-filter="Saved">♥ My Saved</button>
+        </div>
+      </div>
+
+      <div class="cards-grid-3" id="propertiesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Services & Interactive Home Loan EMI Calculator -->
+  <section class="section section-alt" id="servicesSection">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Our Expertise</span>
+          <h2 class="section-title">End-to-End Property &amp; Financial Services</h2>
+          <p class="section-desc">
+            From CIBIL score evaluation and 100% home loan assistance to biometric rent agreements and clear-title audits.
+          </p>
+        </div>
+      </div>
+
+      <div class="services-layout">
+        <div class="services-grid" id="servicesGrid"></div>
+
+        <aside class="emi-card">
+          <h3>Home Loan EMI &amp; Eligibility Estimator</h3>
+          <p>Plan your monthly outflow with our 100% Loan Offer partner bank rates.</p>
+
+          <div class="emi-slider-group">
+            <div class="emi-slider-head">
+              <span>Loan Amount</span>
+              <strong id="emiAmountVal">₹65 Lakh</strong>
+            </div>
+            <input type="range" id="emiAmount" class="emi-range" min="10" max="300" step="5" value="65" />
+          </div>
+
+          <div class="emi-slider-group">
+            <div class="emi-slider-head">
+              <span>Interest Rate</span>
+              <strong id="emiRateVal">8.5% p.a.</strong>
+            </div>
+            <input type="range" id="emiRate" class="emi-range" min="7.0" max="12.0" step="0.1" value="8.5" />
+          </div>
+
+          <div class="emi-slider-group">
+            <div class="emi-slider-head">
+              <span>Loan Tenure</span>
+              <strong id="emiTenureVal">20 Years</strong>
+            </div>
+            <input type="range" id="emiTenure" class="emi-range" min="5" max="30" step="1" value="20" />
+          </div>
+
+          <div class="emi-result-box">
+            <span>Estimated Monthly EMI</span>
+            <strong id="emiMonthlyResult">₹56,408/mo</strong>
+          </div>
+
+          <button type="button" id="openLoanHelpBtn" class="btn btn-primary" style="width: 100%;">
+            Check CIBIL &amp; Apply for 100% Loan →
+          </button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Stories / Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Homebuyer Experiences</span>
+          <h2 class="section-title">Trusted by Families &amp; Investors Across Pune</h2>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “Certified Properties arranged four back-to-back site visits in Kharadi with zero brokerage and negotiated
+              a direct developer bottom rate for our 3 BHK at BramhaCorp Meander.”
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <strong>Rohan &amp; Meera Joshi</strong>
+            <span>Homeowners, Kharadi • Pune</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “Their team verified every 7/12 and Collector NA sanction document before we booked our plot in Lohegaon.
+              Even the home loan sanction came through smoothly in ten days.”
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <strong>Vikramaditya Patwardhan</strong>
+            <span>NA Plot Investor, Lohegaon</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-quote">
+              “Relocating to Viman Nagar for work was effortless. Within 48 hours we toured Neco Gardens, completed our
+              registered biometric rent agreement, and moved in.”
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <strong>Ananya &amp; Siddharth Nair</strong>
+            <span>Tenants, Viman Nagar</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Certified Properties -->
+  <section class="section section-alt" id="aboutSection">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-main-frame">
+            <img
+              src="assets/images/property-villa-bungalow.jpg"
+              alt="Luxury Pune bungalow developed by Certified Properties"
+            />
+          </div>
+          <div class="about-float-inset">
+            <img
+              src="assets/images/pune-clubhouse.jpg"
+              alt="Resort-style residential clubhouse in Pune"
+            />
+          </div>
+          <div class="about-exp-badge">
+            <strong>10+ Years</strong>
+            <span>Developing &amp; Delivering Pune Properties</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-kicker">About Certified Properties</span>
+          <h2 class="section-title">Building Trust Across Pune’s Fastest-Growing Corridors</h2>
+          <p style="margin-top: 14px; color: var(--text-secondary);">
+            We started with a clear belief: <em>“The customer and their requirements are the basis for our existence as a company.”</em>
+            Headquartered in Lohegaon, Pune, Certified Properties operates as a builder, developer, and real estate advisory
+            handling land development, open Collector NA plots, flats, bungalows, villas, and commercial landmarks.
+          </p>
+          <p style="margin-top: 12px; color: var(--text-secondary);">
+            Every residential and plotted community is curated for verified infrastructure, seamless access to IT parks,
+            schools, hospitals, and roadways — backed by our Bottom Rate Policy.
+          </p>
+
+          <div class="mission-cards">
+            <div class="mission-card">
+              <h4>Our Mission</h4>
+              <p>
+                Identifying and materializing high-conviction real estate investments backed by sharp market research
+                and intelligence.
+              </p>
+            </div>
+            <div class="mission-card">
+              <h4>Our Vision</h4>
+              <p>
+                To be India’s foremost property development, management, and investment company driven by customer
+                satisfaction and sustainability.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Instant Callback -->
+  <section class="section" id="contactSection">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <span class="section-kicker" style="color: var(--gold-400);">Find Us In Pune</span>
+          <h2 class="section-title" style="color: #ffffff;">Speak With a Senior Property Advisor</h2>
+          <p style="color: rgba(255, 255, 255, 0.78); margin-top: 8px; font-size: 0.93rem;">
+            Need bottom-rate quotes, floor plans, or a free guided site visit across Kharadi, Lohegaon, Dhanori, or Wagholi?
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <strong>Free Contact Helpline</strong>
+              <p><a href="tel:919222445513">+91 9222445513</a> / <a href="tel:919320072003">+91 9320072003</a></p>
+            </div>
+            <div class="contact-info-item">
+              <strong>Official Support Emails</strong>
+              <p>
+                <a href="mailto:support@certifiedproperties.in">support@certifiedproperties.in</a><br />
+                <a href="mailto:raj@sairealty.in">raj@sairealty.in</a>
+              </p>
+            </div>
+            <div class="contact-info-item">
+              <strong>Head Office Address</strong>
+              <p>
+                Certified Properties, Shree Building, Lohegaon-Dhanori Road, Lohegaon, Pune, Maharashtra 411047
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 6px;">Get Instant Call Back</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 20px;">
+            Register here for unmatched developer pricing, free site visit pickup, and zero-brokerage assistance.
+          </p>
+
+          <form id="contactForm">
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="contactName">Your Name *</label>
+                <input type="text" id="contactName" class="form-control" placeholder="Full Name" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactPhone">Phone Number *</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="+91 98XXXXXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label class="form-label" for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="Optional" />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contactInterest">Looking For</label>
+                <select id="contactInterest" class="form-control">
+                  <option>Buy Residential Flat</option>
+                  <option>Collector NA Plot / Bungalow</option>
+                  <option>Rent Flat in Pune</option>
+                  <option>Commercial Shop / Showroom</option>
+                  <option>Home Loan / Rent Agreement</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="contactMsg">Preferred Pune Locality &amp; Budget</label>
+              <textarea
+                id="contactMsg"
+                rows="3"
+                class="form-control"
+                placeholder="e.g. 2 BHK in Kharadi or Lohegaon under ₹85 Lakh..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Request Instant Call Back →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-lockup" style="margin-bottom: 14px;">
+            <span class="brand-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 21h18" />
+                <path d="M5 21V7l8-4v18" />
+                <path d="M19 21V11l-6-4" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" style="color: #ffffff;">Certified Properties</span>
+              <span class="brand-sub" style="color: var(--gold-400);">Pune Real Estate</span>
+            </span>
+          </div>
+          <p style="font-size: 0.86rem; line-height: 1.6;">
+            Certified Properties, Shree Building, Lohegaon-Dhanori Road, Lohegaon, Pune, Maharashtra 411047.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Important Links</div>
+          <ul class="footer-links">
+            <li><a href="#projectsSection">Residential Projects</a></li>
+            <li><a href="#projectsSection">Commercial Projects</a></li>
+            <li><a href="#propertiesSection">Properties for Sale</a></li>
+            <li><a href="#propertiesSection">Properties for Rent</a></li>
+            <li><a href="#propertiesSection">Collector NA Plots</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Services &amp; Info</div>
+          <ul class="footer-links">
+            <li><a href="#servicesSection">Home Loans &amp; CIBIL Check</a></li>
+            <li><a href="#servicesSection">Registered Rent Agreement</a></li>
+            <li><a href="#aboutSection">About Certified Properties</a></li>
+            <li><a href="#contactSection">Contact Lohegaon Office</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">New Launch Alerts</div>
+          <p style="font-size: 0.84rem; margin-bottom: 12px;">
+            Receive latest Pune project launches, festive offers &amp; bottom-rate updates.
+          </p>
+          <form id="newsletterForm" style="display: flex; gap: 8px;">
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Enter email"
+              required
+              style="background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.18); color: #ffffff;"
+            />
+            <button type="submit" class="btn btn-primary btn-sm">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">
+        Disclaimer: Certified Properties acts as a real estate advisory &amp; intermediary platform showcasing verified
+        properties and builder developments across Pune. Developer offers, festive discounts, and loan eligibility
+        are subject to builder terms and bank credit approval.
+      </p>
+
+      <div class="footer-bottom">
+        <span>© 2026 Certified Properties Pune. All rights reserved.</span>
+        <span>Built with reference to certifiedproperties.in</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal (Project / Property) -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeDetailBtn" aria-label="Close details">&times;</button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Book Visit / Callback Modal -->
+  <div class="modal-backdrop" id="callbackModal" aria-hidden="true">
+    <div class="modal-dialog" style="width: min(480px, 100%);">
+      <button type="button" class="modal-close" id="closeCallbackBtn" aria-label="Close callback modal">&times;</button>
+      <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 6px;">Schedule Free Site Visit / Callback</h3>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px;">
+        Confirm your details and our Pune advisor will arrange your complimentary site tour and bottom-rate quote.
+      </p>
+      <form id="callbackForm">
+        <div class="form-group">
+          <label class="form-label" for="cbPropertySubject">Property / Service</label>
+          <input type="text" id="cbPropertySubject" class="form-control" readonly />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="cbName">Your Name</label>
+          <input type="text" id="cbName" class="form-control" required />
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="cbPhone">Phone *</label>
+            <input type="tel" id="cbPhone" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cbEmail">Email</label>
+            <input type="email" id="cbEmail" class="form-control" />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Free Callback →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Submit Property Modal -->
+  <div class="modal-backdrop" id="submitPropertyModal" aria-hidden="true">
+    <div class="modal-dialog" style="width: min(560px, 100%);">
+      <button type="button" class="modal-close" id="closeSubmitPropBtn" aria-label="Close submit property modal">&times;</button>
+      <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 6px;">Submit Your Property in Pune</h3>
+      <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 18px;">
+        List your flat, bungalow, Collector NA plot, or commercial space directly with Certified Properties.
+      </p>
+      <form id="submitPropertyForm">
+        <div class="form-group">
+          <label class="form-label" for="submitTitle">Property Title *</label>
+          <input
+            type="text"
+            id="submitTitle"
+            class="form-control"
+            placeholder="e.g. 2 BHK Semi-Furnished Flat in Pride World City"
+            required
+          />
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="submitPurpose">Listing For</label>
+            <select id="submitPurpose" class="form-control">
+              <option value="Sale">Sale</option>
+              <option value="Rent">Rent</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="submitType">Property Type</label>
+            <select id="submitType" class="form-control">
+              <option value="Residential Apartment">Residential Apartment</option>
+              <option value="Bungalow">Bungalow</option>
+              <option value="Open Plot">Open Plot</option>
+              <option value="Commercial Shop">Commercial Shop</option>
+              <option value="Commercial Showroom">Commercial Showroom</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="submitLocality">Pune Locality</label>
+            <select id="submitLocality" class="form-control"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="submitFurnishing">Furnishing</label>
+            <select id="submitFurnishing" class="form-control">
+              <option value="Fully Furnished">Fully Furnished</option>
+              <option value="Semi Furnished">Semi Furnished</option>
+              <option value="Unfurnished">Unfurnished</option>
+              <option value="NA Plot">NA Plot</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-grid-2" style="grid-template-columns: 1fr 1fr 1fr;">
+          <div class="form-group">
+            <label class="form-label" for="submitPrice">Price / Rent (₹) *</label>
+            <input type="number" id="submitPrice" class="form-control" placeholder="6500000" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="submitArea">Area (Sq.Ft) *</label>
+            <input type="number" id="submitArea" class="form-control" placeholder="1050" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="submitBhk">BHK (0 if Plot)</label>
+            <input type="number" id="submitBhk" class="form-control" min="0" max="8" value="2" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Publish to Certified Catalog →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
